@@ -1,0 +1,25 @@
+{
+  "name": "grading-claude-agents-md-agentic-skill",
+  "owner": {
+    "name": "Richard Hightower",
+    "email": "rick@spillwave.com"
+  },
+  "metadata": {
+    "description": "Grades and improves CLAUDE.md (Claude Code) and AGENTS.md (Codex/OpenCode) configuration files",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "grading-claude-agents-md",
+      "description": "Grades and improves CLAUDE.md (Claude Code) and AGENTS.md (Codex/OpenCode) configuration files. Use when asked to grade, score, evaluate, audit, review, improve, fix, optimize, or refactor agent config files. Triggers on 'grade my CLAUDE.md', 'score my AGENTS.md', 'is my CLAUDE.md too big', 'improve my agent config', 'fix my CLAUDE.md', 'optimize context usage', 'reduce tokens in CLAUDE.md', or 'audit my config files'. Automatically grades both files if present, generates improvement plan, and implements changes on approval.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/grading-claude-agents-md"
+      ],
+      "commands": [
+        "./commands/grade-config.md"
+      ]
+    }
+  ]
+}
